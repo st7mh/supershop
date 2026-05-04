@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Checkout — SuperShoop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo">SuperShoop</a>
+    <nav class="nav">
+      <a href="/#shop">Shop</a>
+      <a href="/#about">About</a>
+      <a href="/#shipping">Shipping</a>
+    </nav>
+    <a href="/cart.html" class="cart-link" id="cartLink">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 7h12l-1.5 11h-9L6 7z"/>
+        <path d="M9 7V5a3 3 0 016 0v2"/>
+      </svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </a>
+  </div>
+</header>
+
+<main class="checkout-page">
+  <div class="checkout-grid">
+
+    <div class="checkout-form-wrap">
+      <p class="kicker">Step 1 of 2</p>
+      <h1 class="page-title">Shipping details</h1>
+      <p class="page-sub">We'll use this to deliver your order anywhere in Europe.</p>
+
+      <form id="shippingForm" class="form" novalidate>
+        <div class="field-row">
+          <label class="field">
+            <span>First name</span>
+            <input type="text" name="first_name" required autocomplete="given-name" />
+          </label>
+          <label class="field">
+            <span>Last name</span>
+            <input type="text" name="last_name" required autocomplete="family-name" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Email</span>
+          <input type="email" name="email" required autocomplete="email" />
+        </label>
+
+        <label class="field">
+          <span>Phone</span>
+          <input type="tel" name="phone" required autocomplete="tel" placeholder="+34 600 000 000" />
+        </label>
+
+        <label class="field">
+          <span>Country</span>
+          <select name="country" required>
+            <option value="">Select country…</option>
+            <option value="ES">Spain</option>
+            <option value="FR">France</option>
+            <option value="DE">Germany</option>
+            <option value="IT">Italy</option>
+            <option value="PT">Portugal</option>
+            <option value="NL">Netherlands</option>
+            <option value="BE">Belgium</option>
+            <option value="AT">Austria</option>
+            <option value="IE">Ireland</option>
+            <option value="GR">Greece</option>
+            <option value="PL">Poland</option>
+            <option value="CZ">Czech Republic</option>
+            <option value="SE">Sweden</option>
+            <option value="DK">Denmark</option>
+            <option value="FI">Finland</option>
+            <option value="NO">Norway</option>
+            <option value="CH">Switzerland</option>
+            <option value="GB">United Kingdom</option>
+            <option value="HU">Hungary</option>
+            <option value="RO">Romania</option>
+            <option value="BG">Bulgaria</option>
+            <option value="HR">Croatia</option>
+            <option value="SK">Slovakia</option>
+            <option value="SI">Slovenia</option>
+            <option value="LT">Lithuania</option>
+            <option value="LV">Latvia</option>
+            <option value="EE">Estonia</option>
+            <option value="LU">Luxembourg</option>
+            <option value="MT">Malta</option>
+            <option value="CY">Cyprus</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Street address</span>
+          <input type="text" name="address" required autocomplete="street-address" placeholder="Street, number, apt." />
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span>City</span>
+            <input type="text" name="city" required autocomplete="address-level2" />
+          </label>
+          <label class="field">
+            <span>Postal code</span>
+            <input type="text" name="zip" required autocomplete="postal-code" />
+          </label>
+        </div>
+
+        <p class="form-error" id="formError" hidden></p>
+
+        <button type="submit" class="btn-primary btn-block" id="submitBtn">
+          Continue to payment →
+        </button>
+        <p class="note">You'll be redirected to a secure payment page.</p>
+      </form>
+    </div>
+
+    <aside class="checkout-summary">
+      <h3>Order summary</h3>
+      <div id="summaryItems" class="summary-items"></div>
+      <div class="summary-divider"></div>
+      <div class="summary-row"><span>Subtotal</span><span id="ckSubtotal">€0.00</span></div>
+      <div class="summary-row"><span>Shipping</span><span class="free">Free</span></div>
+      <div class="summary-row total"><span>Total</span><span id="ckTotal">€0.00</span></div>
+      <p class="summary-note">Delivery: up to 30 days across Europe.</p>
+    </aside>
+
+  </div>
+</main>
+
+<script src="/app.js"></script>
+<script src="/checkout.js"></script>
+</body>
+</html>

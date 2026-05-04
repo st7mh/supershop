@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SuperShoop — Curated Goods</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo">SuperShoop</a>
+    <nav class="nav">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#shipping">Shipping</a>
+    </nav>
+    <a href="/cart.html" class="cart-link" id="cartLink">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 7h12l-1.5 11h-9L6 7z"/>
+        <path d="M9 7V5a3 3 0 016 0v2"/>
+      </svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="kicker">EST. 2026 — EUROPE</p>
+    <h1 class="hero-title">
+      Things <em>worth</em><br/>the wait.
+    </h1>
+    <p class="hero-sub">
+      A small, considered collection. Free shipping across Europe.<br/>
+      Allow up to one month for delivery — every piece is worth it.
+    </p>
+    <a href="#shop" class="btn-ghost">Browse the collection ↓</a>
+  </div>
+  <div class="hero-grain"></div>
+</section>
+
+<section id="shop" class="shop">
+  <div class="shop-header">
+    <h2 class="section-title">The Collection</h2>
+    <p class="section-sub" id="productCount">Loading…</p>
+  </div>
+
+  <div class="products" id="products">
+    <!-- Loaded by JS -->
+  </div>
+
+  <div class="empty" id="emptyState" hidden>
+    <p>No products yet. Check back soon.</p>
+  </div>
+</section>
+
+<section id="shipping" class="info-strip">
+  <div class="info-grid">
+    <div class="info-block">
+      <h3>Free Shipping</h3>
+      <p>Every order ships free across Europe. No minimum.</p>
+    </div>
+    <div class="info-block">
+      <h3>Up to One Month</h3>
+      <p>We curate from across the continent. Allow up to 30 days for delivery.</p>
+    </div>
+    <div class="info-block">
+      <h3>Secure Payment</h3>
+      <p>Encrypted checkout powered by Dodo Payments.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-inner">
+    <p class="kicker">About</p>
+    <h2 class="about-title">Slow goods, sent with care.</h2>
+    <p class="about-text">
+      SuperShoop is a small independent storefront for things we'd actually keep on our own shelves. We don't carry everything — we carry what we believe in.
+    </p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="logo-small">SuperShoop</p>
+      <p class="footer-tagline">Curated goods. Europe-wide.</p>
+    </div>
+    <p class="footer-copy">© 2026 SuperShoop. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
